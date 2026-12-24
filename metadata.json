@@ -1,0 +1,6 @@
+{
+  "name": "High Noon Duel",
+  "description": "A real-time multiplayer quick-draw pistol duel with live millisecond gun shoot timers and 4-digit room codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
